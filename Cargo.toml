@@ -1,0 +1,9 @@
+[package]
+name = "rust-csv-analyzer"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Summarize CSV datasets from the command line."
+
+[dependencies]
+csv = "1"
